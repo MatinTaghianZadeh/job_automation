@@ -1,6 +1,6 @@
-# Easy Apply Automator — Chrome Extension
+# Job Application Autofill — Chrome Extension
 
-A Chrome extension that automates job applications on LinkedIn's Easy Apply flow, published live on the Chrome Web Store.
+A Chrome extension that streamlines repetitive web-based job application workflows by automating page detection and form-filling steps, published live on the Chrome Web Store.
 
 ## Live Extension
 
@@ -10,9 +10,9 @@ Free to use, kept up to date.
 
 ## What It Does
 
-Automates repetitive steps in LinkedIn's Easy Apply flow — detecting application pages, auto-filling form fields, and stepping through multi-page applications — saving time on high-volume job applications.
+Detects multi-step application forms and automates the repetitive parts of filling them out — page identification, field detection, and step navigation — reducing manual effort for high-volume applications.
 
-Originally based on an open-source tutorial project, substantially modified and debugged to get it working reliably and shipped to production on the Chrome Web Store.
+Originally based on an open-source tutorial project, substantially modified and debugged to ship a stable, production-ready version to the Chrome Web Store.
 
 ## Tech Stack
 
@@ -27,7 +27,7 @@ Originally based on an open-source tutorial project, substantially modified and 
 ## Files
 
 - `manifest.json` — Extension configuration and permissions
-- `content.js` — Injected script that interacts with LinkedIn's DOM
+- `content.js` — Injected script for DOM detection and interaction
 - `popup.html` / `popup.js` — Extension popup UI and logic
 - `Pages.js` / `IdentifyPages.js` — Page detection and navigation logic
 - `icon_generator.py` — Icon asset generation script
